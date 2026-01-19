@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <title>Şifre Yaratma</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  
+    <div class="container">
+    <h1>Şifrenizi Yaratın!</h1>
+    <input type="text" id="passwordInput" placeholder="Şifrenizi girin">
+    <div id="rules">
+      <p class="rule" data-rule="length">En az 8 karakter</p>
+      <p class="rule" data-rule="uppercase">En az bir büyük harf</p>
+      <p class="rule" data-rule="number">En az bir sayı</p>
+      <p class="rule" data-rule="special">En az bir özel karakter (!,@,#,$ benzeri)</p>
+    </div>
+    <p id="message"></p>
+  </div>
+  
+  <script src="script.js"></script>
+</body>
+</html>
